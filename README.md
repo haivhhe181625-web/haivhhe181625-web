@@ -1,62 +1,47 @@
-<!-- Hãy copy toàn bộ nội dung này và dán vào file README.md trong kho lưu trữ trùng tên với username của bạn trên GitHub -->
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-night-narrow.svg">
+  <source media="(max-width: 600px)" srcset="assets/header-dawn-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-night.svg">
+  <img src="assets/header-dawn.svg" width="100%" alt="Vũ Hồng Hải, full-stack developer. A film camera on a tripod facing the rice fields.">
+</picture>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0a192f&height=250&section=header&text=Vũ%20Hồng%20Hải&fontSize=70&fontAlignY=35&fontColor=ffffff&desc=Chào%20mừng%20đến%20với%20không%20gian%20của%20tôi&descAlignY=62&descAlign=50&descSize=22&animation=twinkling" alt="Header" />
-</div>
+I'm Hải, a software engineer from FPT University in Vietnam. I build web products from the screen down to the database, mostly with Next.js, Node.js and .NET. Right now I'm learning DevOps.
 
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Dancing+Script&weight=700&size=40&duration=4000&pause=1000&color=64FFDA&center=true&vCenter=true&width=600&height=80&lines=V%C5%A9+H%E1%BB%93ng+H%E1%BA%A3i;Software+Engineer;Welcome+to+my+Github+Profile!" alt="Typing SVG" />
-  </a>
-</div>
+[Email](mailto:haitx2004@gmail.com) · [LinkedIn](https://www.linkedin.com/in/hong-hai-vu/)
 
-## 🌌 Về Tôi
+## What I work with
 
-- 🔭 Hiện tại đang làm việc và phát triển tại: **Đại học FPT**
-- 🌱 Đang học hỏi thêm về: **DevOp**
-- 💬 Có thể hỏi tôi về: **Full-stack web**
-- 📫 Cách liên hệ với tôi: **haitx2004@gmail.com**
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/stack-narrow.svg">
+  <img src="assets/stack.svg" width="100%" alt="Every day: TypeScript, React, Next.js, Tailwind CSS, TanStack Query, Node.js, Express, MongoDB, Vitest, Jest, Testing Library, Git. Also in real projects: ASP.NET Core, C#, SignalR, Entity Framework, Python, FastAPI, Redis, BullMQ, MySQL, SQL Server, OpenAI API, LiveKit, Playwright, pytest, shadcn/ui, Docker, GitHub Actions, Nginx, Unity, Java.">
+</picture>
 
----
+## AI I work with
 
-## 🛠️ Công Nghệ & Công Cụ
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/ai-narrow.svg">
+  <img src="assets/ai.svg" width="100%" alt="Claude, Codex, Gemini, GitHub Copilot and Antigravity">
+</picture>
 
-<div align="center">
-  <!-- Bạn có thể thêm bớt icon bằng cách thay đổi giá trị của tham số "i=" -->
-  <!-- Tham khảo danh sách icon tại: https://skillicons.dev/ -->
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,dotnet,cs,html,css,mysql,git,github,vscode,docker,figma" alt="Skills" />
-</div>
+## My 2026
 
----
+**3,603** contributions on **187** days, with **597** pull requests merged at Studee. The busier the month, the higher the sun.
 
-## 📊 Thống Kê Hoạt Động
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/year-2026-narrow.svg">
+  <img src="assets/year-2026.svg" width="100%" alt="GitHub contributions by month in 2026. October was the busiest with 926.">
+</picture>
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=haivhhe181625-web&theme=tokyonight" alt="Profile Details" width="750" />
-</div>
-<br/>
+## Selected work
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=haivhhe181625-web&theme=tokyonight" alt="Stats" width="370" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=haivhhe181625-web&theme=tokyonight" alt="Productive Time" width="370" />
-</div>
+<a href="https://studee.edu.vn"><img src="assets/studee.svg" width="100%" alt="Studee, an English-learning platform"></a>
 
----
+### [Studee](https://studee.edu.vn)
 
-## 🤝 Liên Kết & Mạng Xã Hội
+An English-learning platform where learners practise speaking with AI and schools run their classes. I work across the learner web app, the API, the school portal and the admin panel in a small team.
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/hong-hai-vu/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:haitx2004@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://web.facebook.com/honghai.vu.1426/" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-</div>
+<sub>Next.js, TypeScript, Node.js, Express, MongoDB, Redis, BullMQ, Python, FastAPI, LiveKit, OpenAI, Docker</sub>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0a192f&height=120&section=footer" alt="Footer" />
-</div>
+**[Visit studee.edu.vn →](https://studee.edu.vn)**
+
+The code is private, but I'm happy to walk you through how it works.
