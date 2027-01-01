@@ -1,11 +1,15 @@
+<a href="https://vuhonghai.id.vn">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-night-narrow.svg">
   <source media="(max-width: 600px)" srcset="assets/header-dawn-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-night.svg">
   <img src="assets/header-dawn.svg" width="100%" alt="Vũ Hồng Hải, full-stack developer. A film camera on a tripod facing the rice fields.">
 </picture>
+</a>
 
 I'm Hải, a software engineer from FPT University in Vietnam. I build web products from the screen down to the database, mostly with Next.js, Node.js and .NET. Right now I'm learning DevOps.
+
+**[Step onto my film set: vuhonghai.id.vn →](https://vuhonghai.id.vn)**
 
 [Email](mailto:haitx2004@gmail.com) · [LinkedIn](https://www.linkedin.com/in/hong-hai-vu/)
 
