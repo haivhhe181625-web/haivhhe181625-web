@@ -9,10 +9,12 @@
 
 I'm Hải, a software engineer from FPT University in Vietnam. I build web products from the screen down to the database, mostly with Next.js, Node.js and .NET. Right now I'm learning DevOps.
 
-<a href="https://vuhonghai.id.vn"><picture>
+<a href="https://vuhonghai.id.vn">
+<picture>
   <source media="(max-width: 600px)" srcset="assets/ticket-narrow.svg">
   <img src="assets/ticket.svg" width="100%" alt="Cinema ticket: step onto my film set at vuhonghai.id.vn">
-</picture></a>
+</picture>
+</a>
 
 [Email](mailto:haitx2004@gmail.com) · [LinkedIn](https://www.linkedin.com/in/hong-hai-vu/)
 
